@@ -1,7 +1,6 @@
 # LinearRegressionStatisticalView
 
-A lightweight Python implementation of Simple Linear Regression with statistical analysis capabilities.
-
+Simple Linear Regression implementation with statistical diagnostics, confidence intervals, F-test, R², and predictor comparison.
 ## Features
 
 - Estimate regression coefficients (β0, β1)
